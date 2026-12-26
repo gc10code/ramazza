@@ -1,0 +1,76 @@
+.TH RAMAZZA 1 "2026-12-26" "ramazza 1.0.0" "User Commands"
+.SH NAME
+ramazza \- fast disk usage and junk file analyzer
+.SH SYNOPSIS
+.B ramazza
+.RI [ COMMAND ] " " [ options ] " " [ DIR ]
+.SH DESCRIPTION
+Shows where disk space goes, finds junk and duplicate files, and provides the commands to remove them.
+Only
+.B clean
+deletes, and only the items you picked, after showing the commands and asking.
+Every other command just prints.
+.SH COMMANDS
+.TP
+.B info
+System, memory and disks. Default when no command is given.
+.TP
+.BR scan " [" \fIDIR\fR ]
+Folders, file types, age, sizes and biggest files.
+.TP
+.BR big " [" \fIDIR\fR ]
+Biggest files. See
+.BR \-\-older .
+.TP
+.BR dupes " [" \fIDIR\fR ]
+Identical files, 1 MiB and larger. The oldest copy is kept.
+.TP
+.BR junk " [" \fIDIR\fR ]
+Junk files and the commands to remove them. Your home is always included.
+.TP
+.BR clean " [" \fIDIR\fR ]
+Pick junk items from a list, review the commands, then run them.
+.TP
+.BR gui " [" \fIDIR\fR ]
+Graphical interface.
+.SH OPTIONS
+.TP
+.BR \-n ", " \-\-top " \fIN\fR"
+How many entries to show (20).
+.TP
+.BR \-d ", " \-\-depth " \fIN\fR"
+scan: tree levels (2).
+.TP
+.BR \-m ", " \-\-min " \fISIZE\fR"
+junk, clean, dupes: ignore below SIZE, such as 500K, 10M or 1G.
+.TP
+.BR \-O ", " \-\-older " \fIDAYS\fR"
+big: only files not modified for that many days.
+.TP
+.BR \-r ", " \-\-risk " \fIR\fR"
+junk: enable commands up to
+.BR safe ", " caution " or " all .
+.TP
+.BR \-o ", " \-\-script " \fIFILE\fR"
+junk: write a script to review and run. Existing files are never overwritten.
+.TP
+.BR \-c ", " \-\-commands
+junk, dupes: print commands only.
+.TP
+.BR \-x ", " \-\-all\-disks
+Also enter other mounted disks.
+.TP
+.BR \-t ", " \-\-threads " \fIN\fR"
+Scan threads.
+.TP
+.BR \-j ", " \-\-json
+JSON output.
+.TP
+.BR \-V ", " \-\-version
+Version and license.
+.SH ENVIRONMENT
+.TP
+.B NO_COLOR
+Disables colors.
+.SH LICENSE
+GPL-3.0-or-later.

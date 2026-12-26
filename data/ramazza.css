@@ -1,0 +1,47 @@
+/* Colors come from the palette that gui.c prepends (dark or light). */
+window, .background { background-color: @rz_bg; color: @rz_text; }
+decoration { border-radius: 10px; }
+headerbar { background: @rz_side; color: @rz_text; border: none; border-bottom: 1px solid @rz_line; box-shadow: none; min-height: 48px; padding: 0 10px; }
+headerbar .title { font-weight: 700; }
+.sidebar-nav { background: @rz_side; border-right: 1px solid @rz_line; padding: 10px 8px; }
+.sidebar-nav row { border-radius: 8px; margin: 2px 0; padding: 9px 14px 9px 10px; color: @rz_dim; background: transparent; }
+.sidebar-nav row:hover { background: @rz_hover; color: @rz_text; }
+.sidebar-nav row:selected { background: @rz_select; color: @rz_text; font-weight: 600; }
+.card { background: @rz_card; border: 1px solid @rz_line; border-radius: 12px; padding: 16px 18px; }
+.card-title { font-weight: 700; }
+.big-number { font-size: 34px; font-weight: 800; }
+.page-title { font-size: 20px; font-weight: 800; }
+.dim { color: @rz_dim; }
+.chip { background: @rz_card; border: 1px solid @rz_line; border-radius: 999px; padding: 5px 14px; }
+button { background: @rz_button; color: @rz_text; border: 1px solid @rz_line; border-radius: 8px; box-shadow: none; text-shadow: none; padding: 5px 12px; }
+button:hover { background: @rz_hover; }
+button:active, button:checked { background: @rz_select; }
+button:disabled { color: alpha(@rz_dim, 0.6); }
+button.primary { background: @rz_accent; color: #ffffff; border-color: transparent; font-weight: 700; }
+button.primary:hover { background: shade(@rz_accent, 1.1); }
+button.primary:disabled { background: alpha(@rz_accent, 0.35); color: alpha(#ffffff, 0.6); }
+headerbar button.titlebutton { background: transparent; border-color: transparent; padding: 4px; }
+headerbar button.titlebutton:hover { background: @rz_hover; }
+entry { background: @rz_card; color: @rz_text; border: 1px solid @rz_line; border-radius: 8px; box-shadow: none; }
+entry:focus { border-color: @rz_accent; }
+scrolledwindow.framed { border: 1px solid @rz_line; border-radius: 10px; background: @rz_card; }
+treeview.view { background-color: @rz_card; color: @rz_text; }
+treeview.view:hover { background-color: @rz_hover; }
+treeview.view:selected { background-color: @rz_select; color: @rz_text; }
+treeview.view header button { background: @rz_side; color: @rz_dim; border: none; border-bottom: 1px solid @rz_line; border-radius: 0; font-weight: 600; padding: 7px 8px; }
+treeview.view progressbar { background: @rz_accent; border: none; border-radius: 4px; }
+treeview.view trough, treeview.view.trough { background: @rz_track; border: none; border-radius: 4px; }
+treeview.view check, check { border: 1px solid @rz_dim; border-radius: 4px; background: transparent; box-shadow: none; color: #ffffff; }
+treeview.view check:checked, check:checked { background: @rz_accent; border-color: @rz_accent; }
+textview, textview text { background: @rz_code; color: @rz_text; }
+textview { font-family: monospace; font-size: 12px; }
+paned > separator { background: transparent; min-height: 10px; min-width: 10px; }
+.status { background: @rz_side; border-top: 1px solid @rz_line; padding: 7px 14px; color: @rz_dim; }
+.status progressbar trough, .status progressbar progress { min-height: 4px; border: none; border-radius: 2px; }
+.status progressbar trough { background: @rz_track; }
+.status progressbar progress { background: @rz_accent; }
+popover, menu, tooltip { background: @rz_card; color: @rz_text; border: 1px solid @rz_line; border-radius: 8px; }
+tooltip label { color: @rz_text; }
+menuitem:hover { background: @rz_select; }
+scrollbar { background: transparent; border: none; }
+scrollbar slider { background: alpha(@rz_dim, 0.45); border-radius: 8px; }

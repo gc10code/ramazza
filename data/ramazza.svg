@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2550"/><stop offset="1" stop-color="#0a0d1f"/>
+    </linearGradient>
+    <linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="50" y1="60" x2="206" y2="200">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#4f7cff"/><stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="bristle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd166"/><stop offset="1" stop-color="#ff9f43"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)"/>
+  <rect x="10" y="10" width="236" height="236" rx="54" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="4"/>
+  <circle cx="128" cy="128" r="80" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="22"/>
+  <path d="M59 88A80 80 0 1 1 146 206" fill="none" stroke="url(#ring)" stroke-width="22" stroke-linecap="round"/>
+  <g transform="translate(118 138) rotate(42)">
+    <rect x="-7" y="-112" width="14" height="112" rx="7" fill="#fff"/>
+    <rect x="-24" y="-8" width="48" height="18" rx="7" fill="#a855f7"/>
+    <path d="M-23 10H23C27 34 34 50 42 66Q0 80 -42 66C-34 50 -27 34 -23 10Z" fill="url(#bristle)"/>
+    <path d="M-10 24L-17 58M0 24V62M10 24L17 58" stroke="#0a0d1f" stroke-opacity=".35" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+  <g fill="#22d3ee">
+    <rect x="38" y="140" width="17" height="17" rx="5"/>
+    <rect x="30" y="172" width="12" height="12" rx="4" opacity=".75"/>
+    <rect x="50" y="198" width="14" height="14" rx="4.500" opacity=".85"/>
+    <rect x="28" y="118" width="9" height="9" rx="3" opacity=".55"/>
+    <rect x="80" y="218" width="10" height="10" rx="3" opacity=".6"/>
+  </g>
+</svg>

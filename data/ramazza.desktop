@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=ramazza
+GenericName=Disk Cleaner
+Comment=Sweep your disk, keep what matters
+Exec=ramazza-gui %f
+Icon=ramazza
+Categories=System;Filesystem;GTK;
+Keywords=disk;usage;clean;junk;duplicates;cache;
+MimeType=inode/directory;
+StartupWMClass=ramazza-gui
+Terminal=false
